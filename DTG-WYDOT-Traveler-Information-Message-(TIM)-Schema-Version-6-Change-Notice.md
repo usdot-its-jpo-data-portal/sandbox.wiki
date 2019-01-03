@@ -5,9 +5,7 @@ The Wyoming CV Pilot Traveler Information Message (TIM) data deposits in the [US
 
 3. The following changes have been made to previously existing columns in the new dataset:
    * metadata_generatedAt (calendar_date) => (text)
-   * metadata_securityResultCode (text) => deleted
    * metadata_receivedAt (calendar_date) => (text)
-   * travelerdataframe_content_itis (number) => deleted
    * travelerdataframe_frameType (stringified json object) => (text)
    * travelerdataframe_msgId_mutcdCode (stringified json object) => (text)
    * travelerdataframe_closedPath (stringified json object) => (text)
@@ -25,5 +23,9 @@ The Wyoming CV Pilot Traveler Information Message (TIM) data deposits in the [US
     * metadata_request_snmp_rsuid (number)
     * metadata_request_snmp_status (number)
     * travelerdataframe_content_advisory_sequence (stringified json object)
+    * travelerdataframe_content_workZone_sequence (stringified json object)
+    * travelerdataframe_content_genericSign_sequence (stringified json object)
+    * travelerdataframe_content_speedLimit_sequence (stringified json object)
+    * travelerdataframe_content_exitService_sequence (stringified json object)
 
 5. Columns in the new dataset is ordered alphabetically 
