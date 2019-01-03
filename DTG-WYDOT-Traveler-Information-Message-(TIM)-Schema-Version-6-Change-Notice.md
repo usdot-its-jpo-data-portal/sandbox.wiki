@@ -8,6 +8,10 @@ The Wyoming CV Pilot Traveler Information Message (TIM) data deposits in the [US
    * metadata_securityResultCode (text) => deleted
    * metadata_receivedAt (calendar_date) => (text)
    * travelerdataframe_content_itis (number) => deleted
+   * travelerdataframe_frameType (text) stringified json object => (text)
+   * travelerdataframe_msgId_mutcdCode (text) stringified json object => (text)
+   * travelerdataframe_closedPath (text) stringified json object => (text)
+   * travelerdataframe_directionality (text) stringified json object => (text)
 
 4. The following columns have been added to the new dataset:
     * metadata_request_rsus (text) - stringified json object
