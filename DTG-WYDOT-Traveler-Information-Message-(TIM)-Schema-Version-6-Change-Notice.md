@@ -8,13 +8,13 @@ The Wyoming CV Pilot Traveler Information Message (TIM) data deposits in the [US
    * metadata_securityResultCode (text) => deleted
    * metadata_receivedAt (calendar_date) => (text)
    * travelerdataframe_content_itis (number) => deleted
-   * travelerdataframe_frameType (text) stringified json object => (text)
-   * travelerdataframe_msgId_mutcdCode (text) stringified json object => (text)
-   * travelerdataframe_closedPath (text) stringified json object => (text)
-   * travelerdataframe_directionality (text) stringified json object => (text)
+   * travelerdataframe_frameType (stringified json object) => (text)
+   * travelerdataframe_msgId_mutcdCode (stringified json object) => (text)
+   * travelerdataframe_closedPath (stringified json object) => (text)
+   * travelerdataframe_directionality (stringified json object) => (text)
 
 4. The following columns have been added to the new dataset:
-    * metadata_request_rsus (text) - stringified json object
+    * metadata_request_rsus (stringified json object)
     * metadata_request_snmp_channel (number)
     * metadata_request_snmp_deliverystart (text)
     * metadata_request_snmp_deliverystop (text)
@@ -24,8 +24,6 @@ The Wyoming CV Pilot Traveler Information Message (TIM) data deposits in the [US
     * metadata_request_snmp_msgid (number)
     * metadata_request_snmp_rsuid (number)
     * metadata_request_snmp_status (number)
-    * travelerdataframe_content_advisory_sequence (text) - stringified json object
-    * travelerdataframe_desc_nodes (text) - stringified json object
-    * travelerdataframe_id (text) - stringified json object
+    * travelerdataframe_content_advisory_sequence (stringified json object)
 
 5. Columns in the new dataset is ordered alphabetically 
