@@ -1,0 +1,15 @@
+Other than organizing data by its generated-at timestamps, data in the CV Pilot (CVP) Sandbox are provided as they were received from data providers with no additions or modifications. Data may be available in the CVP Sandbox on the day they were generated or with a couple days of lag from the date of generation.
+
+Data from WYDOT CVP are generated 7 days a week. For THEA CVP, only data generated on weekdays are publicly accessible.
+
+The sandbox data does not contain the full dataset for each data type as some records were retracted to preserve privacy. The data also have not been checked for completeness and duplication. Please account for these factors when you use these data in your research and analyses.
+
+Below are logs of known data pipeline downtime.
+
+**WYDOT**
+- WYDOT BSM pipeline was down between 2020-09-01 and 2020-09-11 due to an [issue](https://github.com/usdot-jpo-ode/jpo-s3-deposit/issues/22) with ODE.
+- WYDOT BSM pipeline was down between 2019-10-01 and 2019-10-11 due to an issue with ODE.
+- WYDOT BSM pipeline was down between 2019-09-09 and 2019-09-16 due to an issue with ODE.
+- WYDOT BSM pipeline was down between 2019-08-21 and 2019-09-03 due to an issue with ODE.
+- WYDOT TIM pipeline was down between 2019-07-01 and 2019-08-21.
+
