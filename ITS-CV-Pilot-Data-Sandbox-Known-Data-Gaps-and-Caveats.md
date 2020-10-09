@@ -1,4 +1,4 @@
-Other than organizing data by its generated-at timestamps, data in the CV Pilot (CVP) Sandbox are provided as they were received from data providers with no additions or modifications. Data may be available in the CVP Sandbox on the day they were generated or with a couple days of lag from the date of generation.
+Other than organizing data by their generated-at timestamps, data in the CV Pilot (CVP) Sandbox are provided as they were received from data providers with no additions or modifications. Data may be available in the CVP Sandbox on the day they were generated or with a couple days of lag from the date of generation.
 
 Data from WYDOT CVP are generated 7 days a week. For THEA CVP, only data generated on weekdays are publicly accessible.
 
