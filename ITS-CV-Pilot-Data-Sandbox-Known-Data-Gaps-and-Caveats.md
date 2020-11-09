@@ -14,3 +14,5 @@ Below are logs of known data pipeline downtime.
 - WYDOT BSM pipeline was down between 2019-08-21 and 2019-09-03 due to an issue with ODE.
 - WYDOT TIM pipeline was down between 2019-07-01 and 2019-08-21.
 
+**THEA**
+- THEA BSM/TIM/SPAT data are missing on 2020-11-02. We are currently investigating if this is expected.
