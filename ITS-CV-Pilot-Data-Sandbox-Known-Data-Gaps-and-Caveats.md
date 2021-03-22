@@ -7,7 +7,8 @@ The sandbox data does not contain the full dataset for each data type as some re
 Below are logs of known data pipeline downtime.
 
 **WYDOT**
-- WYDOT BSM data was found to be missing since 3/14 - we are looking into this.
+- WYDOT BSM and TIM data were found to be missing since 3/19 - we are looking into this.
+- WYDOT BSM data was down 2021-03-14 - this has been backfilled.
 - WYDOT BSM and TIM pipeline was down between 2021-01-27 and 2021-02-01 due to [Issue #32](https://github.com/usdot-jpo-ode/jpo-s3-deposit/issues/32). Some BSM data has been backfilled but TIM data is still missing from 2021-01-26-22 to 2021-01-31 and will not be backfilled.
 - WYDOT BSM and TIM pipeline was down between 2021-01-22 and 2021-01-26 due to [Issue #32](https://github.com/usdot-jpo-ode/jpo-s3-deposit/issues/32). Some BSM data has been backfilled but TIM data is still missing from 2021-01-21 to 2021-01-26 and will not be backfilled.
 - WYDOT BSM pipeline was down between 2020-11-01 and 2020-11-02 due to [Issue #21](https://github.com/usdot-jpo-ode/jpo-s3-deposit/issues/21) with ODE. The data has been backfilled but we have not yet checked the data for completeness or duplication.
@@ -18,8 +19,9 @@ Below are logs of known data pipeline downtime.
 - WYDOT TIM pipeline was down between 2019-07-01 and 2019-08-21.
 
 **THEA**
-- THEA TIM/SPAT data was found to be missing for 2021-03-09 - we are currently looking into this.
-- THEA TIM/SPAT data was found to be missing for 2021-03-01, 2021-03-02, and 2021-03-05 - we are currently looking into this.
-- THEA TIM/SPAT data was found to be missing for 2021-02-19 - this is expected by the project.
+- No THEA TIM/SPAT data for 2021-03-17 - 2021-03-19 (this is expected by the project).
+- No THEA TIM/SPAT data for 2021-03-09 (this is expected by the project).
+- No THEA TIM/SPAT data for 2021-03-01, 2021-03-02, and 2021-03-05 (this is expected by the project).
+- No THEA TIM/SPAT data for 2021-02-19 (this is expected by the project).
 - THEA BSM/TIM/SPAT data was missing for 2021-01-08 due to server updates, but the data has been backfilled as of 2021-01-11.
 - THEA BSM/TIM/SPAT pipeline was down on 2020-11-02 due to RSU upload issues, but the data has been backfilled as of 2020-12-01.
