@@ -10,7 +10,7 @@ The issue had to do with the recent ODE release and group names. The local Docke
 
 
 **WYDOT**
-- WYDOT BSM and TIM data were found to be missing since 2021-03-19 - this has been resolved as of 2021-03-26. 
+- WYDOT BSM and TIM data were found to be missing since 2021-03-19 due to a recent ODE release. This has been resolved as of 2021-03-26. 
 - WYDOT BSM data was down 2021-03-14 - this has been backfilled.
 - WYDOT BSM and TIM pipeline was down between 2021-01-27 and 2021-02-01 due to [Issue #32](https://github.com/usdot-jpo-ode/jpo-s3-deposit/issues/32). Some BSM data has been backfilled but TIM data is still missing from 2021-01-26-22 to 2021-01-31 and will not be backfilled.
 - WYDOT BSM and TIM pipeline was down between 2021-01-22 and 2021-01-26 due to [Issue #32](https://github.com/usdot-jpo-ode/jpo-s3-deposit/issues/32). Some BSM data has been backfilled but TIM data is still missing from 2021-01-21 to 2021-01-26 and will not be backfilled.
