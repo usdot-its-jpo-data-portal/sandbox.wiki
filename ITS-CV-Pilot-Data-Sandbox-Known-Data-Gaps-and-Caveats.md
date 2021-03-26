@@ -6,8 +6,11 @@ The sandbox data does not contain the full dataset for each data type as some re
 
 Below are logs of known data pipeline downtime.
 
+The issue had to do with the recent ODE release and group names. The local Docker file is updated for proper group naming and we are back up and processing as expected. A PR is created and in progress to get this added to the ODE.
+
+
 **WYDOT**
-- WYDOT BSM and TIM data were found to be missing since 3/19 - we are looking into this.
+- WYDOT BSM and TIM data were found to be missing since 2021-03-19 - this has been resolved as of 2021-03-26. 
 - WYDOT BSM data was down 2021-03-14 - this has been backfilled.
 - WYDOT BSM and TIM pipeline was down between 2021-01-27 and 2021-02-01 due to [Issue #32](https://github.com/usdot-jpo-ode/jpo-s3-deposit/issues/32). Some BSM data has been backfilled but TIM data is still missing from 2021-01-26-22 to 2021-01-31 and will not be backfilled.
 - WYDOT BSM and TIM pipeline was down between 2021-01-22 and 2021-01-26 due to [Issue #32](https://github.com/usdot-jpo-ode/jpo-s3-deposit/issues/32). Some BSM data has been backfilled but TIM data is still missing from 2021-01-21 to 2021-01-26 and will not be backfilled.
