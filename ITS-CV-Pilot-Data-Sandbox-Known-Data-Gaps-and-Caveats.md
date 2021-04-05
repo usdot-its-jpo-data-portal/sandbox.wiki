@@ -1,13 +1,18 @@
-Other than organizing data by their generated-at timestamps, data in the CV Pilot (CVP) Sandbox are provided as they were received from data providers with no additions or modifications. Data may be available in the CVP Sandbox on the day they were generated or with a couple days of lag from the date of generation.
+Other than organizing data by their generated-at timestamps, data in the CV Pilot (CVP) Sandbox are provided as they were received from data providers with no additions or modifications. Data may be available in the CVP Sandbox on the day they were generated or with a couple days of lag from the date of generation. 
+
+Current pilot sites and their data include:
+
+Pilot Site | Message Type Available | Update Frequency | Deposit Time Frame
+--- | --- | --- | ---
+Wyoming DOT (wydot) | BSM and TIM data using ODE depositor | every 5 minutes | 11/09/2017 - present
+Tampa-Hillsborough Expressway Authority (thea) | BSM, TIM, and SPAT, compliant with J2735 specification | Nightly | 01/14/2019 - 03/19/2021
+New York City DOT (nycdot) | Not yet available | Not yet available | Not yet available
 
 Data from WYDOT CVP are generated 7 days a week. For THEA CVP, only data generated on weekdays are publicly accessible.
 
 The sandbox data does not contain the full dataset for each data type as some records were retracted to preserve privacy. The data also have not been checked for completeness and duplication. Please account for these factors when you use these data in your research and analyses.
 
 Below are logs of known data pipeline downtime.
-
-The issue had to do with the recent ODE release and group names. The local Docker file is updated for proper group naming and we are back up and processing as expected. A PR is created and in progress to get this added to the ODE.
-
 
 **WYDOT**
 - WYDOT BSM and TIM data were found to be missing since 2021-03-19 due to a recent ODE release. This has been resolved as of 2021-03-26. 
