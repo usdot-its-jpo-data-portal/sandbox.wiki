@@ -4,7 +4,7 @@ Current pilot sites and their data include:
 
 Pilot Site | Message Type Available | Update Frequency | Deposit Time Frame
 --- | --- | --- | ---
-Wyoming DOT (wydot) | BSM and TIM data using ODE depositor | every 5 minutes | 11/09/2017 - present
+Wyoming DOT (wydot) | BSM and TIM data using [ODE depositor](https://github.com/usdot-jpo-ode/jpo-ode/blob/master/docs/ODE_Output_Schema_Reference.docx) | every 5 minutes | 11/09/2017 - present
 Tampa-Hillsborough Expressway Authority (thea) | BSM, TIM, and SPAT, compliant with J2735 specification | Nightly | 01/14/2019 - 03/19/2021
 New York City DOT (nycdot) | Not yet available | Not yet available | Not yet available
 
