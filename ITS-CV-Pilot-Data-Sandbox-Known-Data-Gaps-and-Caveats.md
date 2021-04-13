@@ -1,4 +1,4 @@
-Other than organizing data by their generated-at timestamps, data in the CV Pilot (CVP) Sandbox are provided as they were received from data providers with no additions or modifications. Data may be available in the CVP Sandbox on the day they were generated or with a couple days of lag from the date of generation. 
+Other than organizing data by their generated-at timestamps, data in the CV Pilot (CVP) Sandbox are provided as they were received from data providers with no additions or modifications. Data may be available in the CVP Sandbox on the day they were generated or with a couple of days of lag from the date of generation.
 
 Current pilot sites and their data include:
 
@@ -8,7 +8,7 @@ Wyoming DOT (wydot) | BSM and TIM data using [ODE depositor](https://github.com/
 Tampa-Hillsborough Expressway Authority (thea) | BSM, TIM, and SPAT, compliant with J2735 specification | Nightly | 01/14/2019 - 03/19/2021
 New York City DOT (nycdot) | Not yet available | Not yet available | Not yet available
 
-Data from WYDOT CVP are generated 7 days a week. For THEA CVP, only data generated on weekdays are publicly accessible.
+Data from WYDOT CVP are generated 7 days a week. For THEA CVP, only data generated on weekdays are publicly accessible. The data held in this data sandbox are not affected by the interventions of the CV pilot and can be analyzed without accounting for the baseline/test periods.
 
 The sandbox data does not contain the full dataset for each data type as some records were retracted to preserve privacy. The data also have not been checked for completeness and duplication. Please account for these factors when you use these data in your research and analyses.
 
