@@ -4,8 +4,8 @@ Current pilot sites and their data include:
 
 Pilot Site | Message Type Available | Update Frequency | Deposit Time Frame
 --- | --- | --- | ---
-Wyoming DOT (wydot) | BSM and TIM data using [ODE depositor](https://github.com/usdot-jpo-ode/jpo-ode/blob/master/docs/ODE_Output_Schema_Reference.docx) | every 5 minutes | 11/09/2017 - present
-Tampa-Hillsborough Expressway Authority (thea) | BSM, TIM, and SPAT, compliant with J2735 specification | Nightly | 01/14/2019 - 03/19/2021
+Wyoming DOT (wydot) | BSM and TIM data using [ODE depositor](https://github.com/usdot-jpo-ode/jpo-ode/blob/master/docs/ODE_Output_Schema_Reference.docx) | every 5 minutes | 2017-11-09 to present
+Tampa-Hillsborough Expressway Authority (thea) | BSM, TIM, and SPAT, compliant with J2735 specification | Nightly | 2019-01-14 to 2021-03-19
 New York City DOT (nycdot) |  Event Logs | Weekly (Sunday to Monday overnight) | 2021-01 to present
 
 Data from WYDOT CVP are generated 7 days a week. For THEA CVP, only data generated on weekdays are publicly accessible. Time and location information for data from NYCDOT is obfuscated and files are aggregated to day-of-week and time-of-day bins. The data held in this data sandbox are not affected by the interventions of the CV pilot and can be analyzed without accounting for the baseline/test periods.
