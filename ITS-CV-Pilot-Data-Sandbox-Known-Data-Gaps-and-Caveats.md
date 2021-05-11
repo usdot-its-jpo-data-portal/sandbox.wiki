@@ -1,4 +1,4 @@
-Other than organizing data by their generated-at timestamps, data in the CV Pilot (CVP) Sandbox are provided as they were received from data providers with no additions or modifications. Data may be available in the CVP Sandbox on the day they were generated or with a couple of days of lag from the date of generation. For data from NYCDOT, the month's data can be expected to be finalized by about 11-18 days into the next month.
+Other than organizing data by their generated-at timestamps, data in the CV Pilot (CVP) Sandbox are provided as they were received from data providers with no additions or modifications. Data may be available in the CVP Sandbox on the day they were generated or with a couple of days of lag from the date of generation. For data from NYCDOT, each month’s data will be finalized about 11-18 days into the following month.
 
 Current pilot sites and their data include:
 
@@ -8,7 +8,7 @@ Wyoming DOT (wydot) | BSM and TIM data using [ODE depositor](https://github.com/
 Tampa-Hillsborough Expressway Authority (thea) | BSM, TIM, and SPAT, compliant with J2735 specification | Nightly | 2019-01-14 to 2021-03-19
 New York City DOT (nycdot) |  Event Logs | Weekly (Sunday to Monday overnight) | 2021-01 to present
 
-Data from WYDOT CVP are generated 7 days a week. For THEA CVP, only data generated on weekdays are publicly accessible. Time and location information for data from NYCDOT is obfuscated and files are aggregated to day-of-week and time-of-day bins. The data held in this data sandbox are not affected by the interventions of the CV pilot and can be analyzed without accounting for the baseline/test periods.
+Data from WYDOT CVP are generated 7 days a week. For THEA CVP, only data generated on weekdays are publicly accessible. NYCDOT data is released weekly when data management requirements are met. Time and location information for data from NYCDOT is obfuscated and files are aggregated to day-of-week and time-of-day bins. The data held in this data sandbox are not affected by the interventions of the CV pilot and can be analyzed without accounting for the baseline/test periods.
 
 The sandbox data does not contain the full dataset for each data type as some records were retracted to preserve privacy. The data also have not been checked for completeness and duplication. Please account for these factors when you use these data in your research and analyses.
 
